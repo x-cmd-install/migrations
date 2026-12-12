@@ -33,7 +33,7 @@ Total: **8,307** lines of code across **142** files in the top 5 languages.
 ## Release
 
 - **Latest**: `mybatis-migrations-3.6.0` (2026-07-10)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **8,307** lines of code across **142** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 427 · **Open PRs**: 2 · **Closed issues**: 96 · **Open issues**: 20 · **Commits**: 1271
+- **Releases**: 19 · **Merged PRs**: 429 · **Open PRs**: 2 · **Closed issues**: 96 · **Open issues**: 20 · **Commits**: 1275
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 5 | 2 | 0 | 0 | 5 |
-| last60d | 2026-10-12 | 0 | 13 | 2 | 0 | 0 | 14 |
-| 90d | 2026-09-12 | 0 | 18 | 2 | 0 | 0 | 20 |
-| last180d | 2026-06-14 | 1 | 45 | 2 | 0 | 0 | 57 |
-| 360d | 2025-12-16 | 2 | 91 | 2 | 1 | 0 | 127 |
-| last720d | 2024-12-21 | 2 | 154 | 2 | 1 | 1 | 362 |
+| 30d | 2026-11-12 | 0 | 7 | 2 | 0 | 0 | 7 |
+| last60d | 2026-10-13 | 0 | 14 | 2 | 0 | 0 | 16 |
+| 90d | 2026-09-13 | 0 | 20 | 2 | 0 | 0 | 22 |
+| last180d | 2026-06-15 | 1 | 47 | 2 | 0 | 0 | 59 |
+| 360d | 2025-12-17 | 2 | 93 | 2 | 1 | 0 | 129 |
+| last720d | 2024-12-22 | 2 | 156 | 2 | 1 | 1 | 366 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for migrations lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:11:16Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:19:12Z._
