@@ -14,12 +14,12 @@ x install migrations
 
 ## Code insight
 
-Total: **8,307** lines of code across **142** files in the top 5 languages.
+Total: **8,340** lines of code across **142** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 6,101 | 2,267 | 1,225 | 91 |
-| Xml | 1,479 | 346 | 255 | 20 |
+| Java | 6,123 | 2,267 | 1,226 | 91 |
+| Xml | 1,490 | 346 | 255 | 20 |
 | Sql | 244 | 604 | 167 | 29 |
 | Sh | 242 | 68 | 31 | 1 |
 | Batch | 173 | 0 | 37 | 1 |
@@ -33,26 +33,26 @@ Total: **8,307** lines of code across **142** files in the top 5 languages.
 ## Release
 
 - **Latest**: `mybatis-migrations-3.6.0` (2026-07-10)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 227 · **Forks**: 79 · **Open issues**: 116 · **Contributors**: 26
+- **Stars**: 226 · **Forks**: 79 · **Open issues**: 116 · **Contributors**: 26
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 431 · **Open PRs**: 1 · **Closed issues**: 96 · **Open issues**: 20 · **Commits**: 1279
+- **Releases**: 19 · **Merged PRs**: 433 · **Open PRs**: 0 · **Closed issues**: 96 · **Open issues**: 20 · **Commits**: 1289
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 7 | 1 | 0 | 0 | 7 |
-| last60d | 2026-10-17 | 0 | 13 | 1 | 0 | 0 | 15 |
-| 90d | 2026-09-17 | 0 | 21 | 1 | 0 | 0 | 22 |
-| last180d | 2026-06-19 | 1 | 47 | 1 | 0 | 0 | 59 |
-| 360d | 2025-12-21 | 2 | 93 | 1 | 1 | 0 | 129 |
-| last720d | 2024-12-26 | 2 | 158 | 1 | 1 | 1 | 370 |
+| 30d | 2026-11-17 | 0 | 9 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-18 | 0 | 15 | 0 | 0 | 0 | 23 |
+| 90d | 2026-09-18 | 0 | 22 | 0 | 0 | 0 | 30 |
+| last180d | 2026-06-20 | 1 | 49 | 0 | 0 | 0 | 67 |
+| 360d | 2025-12-22 | 2 | 95 | 0 | 1 | 0 | 137 |
+| last720d | 2024-12-27 | 2 | 159 | 0 | 1 | 1 | 379 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for migrations lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:40:17Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:40:53Z._
